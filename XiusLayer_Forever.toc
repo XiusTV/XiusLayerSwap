@@ -1,0 +1,17 @@
+## Interface: 16001
+## Title: |cffd4a85aXius|r |cff7fd4ffLayer Swap|r
+## Notes: Shows the layer you are on, asks a host for a swap, and optionally hosts swaps for others. Type /xlayer
+## Version: 1.2.0
+## Author: Xius
+## Category: User Interface
+## Group: XiusCore
+## Dependencies: XiusCore
+## X-Part-Of: XiusCore
+## AllowLoadGameType: forever, camelot
+## LoadSavedVariablesFirst: 1
+## SavedVariables: XiusLayerDB
+## IconTexture: Interface\Icons\Spell_Nature_AstralRecal
+
+Core.lua
+Scanner.lua
+UI.lua
