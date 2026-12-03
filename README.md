@@ -42,24 +42,20 @@ Built as a module for **Xius Core**, **Xius Layer Swap** identifies your active 
 
 ---
 
-## The Xius AddOn Suite
+## 🧩 More From Xius
 
-Install only the modules you want—every addon integrates seamlessly into **Xius Core**:
-
-| AddOn | Command | Description | Links |
-| :--- | :--- | :--- | :--- |
-| **Xius Core** | `/xius` | Central settings hub, global frame mover, profiles & QoL toolkit | [CurseForge](https://www.curseforge.com/wow/addons/xius-core) \| [GitHub](https://github.com/XiusTV/XiusCore) |
-| **Xius Gear Set** | `/xgear` | Equipment sets, slot flyouts, mount/zone/spec auto-swaps & trinket queue | [CurseForge](https://www.curseforge.com/wow/addons/xius-gear-set/) \| [GitHub](https://github.com/XiusTV/XiusGearSet) |
-| **Xius Instances** | `/xinst` | Dungeon & raid maps, boss pins, routes, quests & live location tracking | [CurseForge](https://www.curseforge.com/wow/addons/xius-instances/) \| [GitHub](https://github.com/XiusTV/XiusInstances) |
-| **Xius It's Dead** | `/xdead` | Active DoT lethal-threshold prediction, bar overlays & portrait kill markers | [CurseForge](https://www.curseforge.com/wow/addons/xius-its-dead/) \| [GitHub](https://github.com/XiusTV/XiusItsDead) |
-| **Xius Kill Streak** | `/xkill` | Ten-tier escalating kill streak announcer, banner & audio callouts | [CurseForge](https://www.curseforge.com/wow/addons/xius-kill-streak) \| [GitHub](https://github.com/XiusTV/XiusKillStreak) |
-| **Xius Layer Swap** | `/xlayer` | Zone layer detection, layer-hop requests & automated swap hosting | [CurseForge](https://www.curseforge.com/wow/addons/xius-layer-swap/) \| [GitHub](https://github.com/XiusTV/XiusLayerSwap) |
-| **Xius Marks Bar** | `/xmark` | Compact raid target marker bar, pull timers, checks & radial wheels | [CurseForge](https://www.curseforge.com/wow/addons/xius-marks-bar) \| [GitHub](https://github.com/XiusTV/XiusMarksBar) |
-| **Xius Max Graphics** | `/xgfx` | Granular graphics presets, screen tints & gather/loot sparkles | [CurseForge](https://www.curseforge.com/wow/addons/xius-max-graphics) \| [GitHub](https://github.com/XiusTV/XiusMaxGFX) |
-| **Xius Spell Ranks** | `/xspell` | Outdated action-bar spell rank scanner & one-click upgrade review | [CurseForge](https://www.curseforge.com/wow/addons/xius-spell-upgrade) \| [GitHub](https://github.com/XiusTV/XiusSpellUpgrade) |
-| **Xius Threat Meter** | `/xthreat` | Live combat threat meter, aggro alerts & out-of-combat ability estimator | [CurseForge](https://www.curseforge.com/wow/addons/xius-threat-meter) \| [GitHub](https://github.com/XiusTV/XiusThreatMeter) |
-| **Xius XP/Rep Tracker** | `/xxp` | HUD XP/reputation card, quest-log predictions & session telemetry | [CurseForge](https://www.curseforge.com/wow/addons/xius-xp-and-reputation-tracker) \| [GitHub](https://github.com/XiusTV/XiusXPTracker) |
-| **Xius Debug** | `/xbug` | Clean Lua error, secret-value & combat-taint capture viewer | [CurseForge](https://www.curseforge.com/wow/addons/xius-debug) \| [GitHub](https://github.com/XiusTV/XiusDebug) |
+- **[Xius Core](https://www.curseforge.com/wow/addons/xius-core)** — Central dark-mode settings hub, Quality of Life automation, Flight Map upgrade, and Account Gold tracker
+- **[Xius Debug](https://www.curseforge.com/wow/addons/xius-debug)** (`/xbug`) — Unified Lua error and taint capture viewer
+- **[Xius Gear Set](https://www.curseforge.com/wow/addons/xius-gear-set)** (`/xgear`) — Equipment manager, slot flyouts, gear automation, and trinket queue
+- **[Xius Instances](https://www.curseforge.com/wow/addons/xius-instances)** (`/xinst`) — Interactive dungeon maps, boss pins, loot viewer, and recommended routes
+- **[Xius It's Dead](https://www.curseforge.com/wow/addons/xius-its-dead)** (`/xdead`) — DoT kill prediction overlays on unit frames and nameplates
+- **[Xius Kill Streak](https://www.curseforge.com/wow/addons/xius-kill-streak)** (`/xkill`) — Ten-tier escalating PvE/PvP kill streak announcer
+- **[Xius Layer Swap](https://www.curseforge.com/wow/addons/xius-layer-swap)** (`/xlayer`) — Open-world layer detection, swap requests, and automated hosting
+- **[Xius Marks Bar](https://www.curseforge.com/wow/addons/xius-marks-bar)** (`/xmark`) — Compact raid marking bar, radial mark wheels, and pull timers
+- **[Xius Max Graphics](https://www.curseforge.com/wow/addons/xius-max-graphics)** (`/xgfx`) — Tiered graphics presets, color tints, and gathering/quest sparkles
+- **[Xius Spell Upgrade](https://www.curseforge.com/wow/addons/xius-spell-upgrade)** (`/xspell`) — Action-bar spell upgrade scanner and one-click upgrade workspace
+- **[Xius Threat Meter](https://www.curseforge.com/wow/addons/xius-threat-meter)** (`/xthreat`) — Real-time group threat meter and out-of-combat Ability Threat Estimator
+- **[Xius XP/Rep Tracker](https://www.curseforge.com/wow/addons/xius-xp-and-reputation-tracker)** (`/xxp`) — Movable XP, reputation, battleground record, and session telemetry HUD card
 
 ---
 
